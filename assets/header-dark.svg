@@ -1,0 +1,79 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Priyanshu Gupta - Full-Stack Developer and Competitive Programmer">
+  <defs>
+    <linearGradient id="bgGradDark" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="60%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#082F49"/>
+    </linearGradient>
+    <linearGradient id="accentBarDark" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="50%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+    <radialGradient id="glow1Dark" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1050 60) rotate(135) scale(360 220)">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2Dark" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(180 270) rotate(30) scale(320 180)">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dotGridDark" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#334155" fill-opacity="0.55"/>
+    </pattern>
+  </defs>
+
+  <!-- Card Background -->
+  <rect x="1" y="1" width="1198" height="298" rx="16" fill="url(#bgGradDark)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1198" height="298" rx="16" fill="url(#dotGridDark)" opacity="0.6"/>
+  <rect x="1" y="1" width="1198" height="298" rx="16" fill="url(#glow1Dark)"/>
+  <rect x="1" y="1" width="1198" height="298" rx="16" fill="url(#glow2Dark)"/>
+
+  <!-- Top Gradient Accent Strip -->
+  <path d="M16 1 H1184 A15 15 0 0 1 1199 16 V18 H1 V16 A15 15 0 0 1 16 1 Z" fill="url(#accentBarDark)"/>
+
+  <!-- Subtle Code Motif (Right Side) -->
+  <g transform="translate(860, 48)" opacity="0.95">
+    <rect width="286" height="204" rx="12" fill="#0F172A" fill-opacity="0.85" stroke="#1E293B" stroke-width="1.2"/>
+    <circle cx="20" cy="18" r="4.5" fill="#334155"/>
+    <circle cx="35" cy="18" r="4.5" fill="#334155"/>
+    <circle cx="50" cy="18" r="4.5" fill="#334155"/>
+    <line x1="1" y1="34" x2="285" y2="34" stroke="#1E293B" stroke-width="1"/>
+
+    <text x="20" y="62" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#94A3B8">const <tspan fill="#38BDF8" font-weight="600">developer</tspan> = {</text>
+    <text x="34" y="86" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#94A3B8">focus: <tspan fill="#F8FAFC">"Full-Stack &amp; CP"</tspan>,</text>
+    <text x="34" y="108" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#94A3B8">stack: <tspan fill="#F8FAFC">"MERN + TypeScript"</tspan>,</text>
+    <text x="34" y="130" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#94A3B8">solved: <tspan fill="#38BDF8" font-weight="600">1700+</tspan>,</text>
+    <text x="34" y="152" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#94A3B8">streak: <tspan fill="#22D3EE" font-weight="600">"320 days"</tspan></text>
+    <text x="20" y="176" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#94A3B8">};</text>
+  </g>
+
+  <!-- Main Identity Content -->
+  <g transform="translate(56, 56)">
+    <!-- Eyebrow Pill -->
+    <rect x="0" y="0" width="212" height="28" rx="14" fill="#0C4A6E" fill-opacity="0.65" stroke="#0284C7" stroke-width="1"/>
+    <circle cx="16" cy="14" r="4" fill="#38BDF8"/>
+    <text x="28" y="18.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#7DD3FC" letter-spacing="0.4">NIT JALANDHAR  •  CSE '29</text>
+
+    <!-- Full Name -->
+    <text x="0" y="76" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" fill="#F8FAFC" letter-spacing="-0.8">Priyanshu Gupta</text>
+
+    <!-- Tagline -->
+    <text x="0" y="110" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#38BDF8">Full-Stack Web Developer  •  Competitive Programmer</text>
+
+    <!-- Intro Line -->
+    <text x="0" y="144" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" fill="#94A3B8">Building production MERN applications &amp; solving algorithmic problems at scale.</text>
+
+    <!-- Highlight Pills -->
+    <g transform="translate(0, 172)">
+      <rect x="0" y="0" width="184" height="28" rx="6" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+      <text x="12" y="18.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#E2E8F0">LeetCode Knight  •  <tspan fill="#38BDF8">1982</tspan></text>
+
+      <rect x="196" y="0" width="192" height="28" rx="6" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+      <text x="208" y="18.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#E2E8F0">Codeforces Expert  •  <tspan fill="#38BDF8">1609</tspan></text>
+
+      <rect x="400" y="0" width="166" height="28" rx="6" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+      <text x="412" y="18.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#E2E8F0">GSSoC'26 <tspan fill="#22D3EE">Contributor</tspan></text>
+    </g>
+  </g>
+</svg>
