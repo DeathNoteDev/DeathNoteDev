@@ -18,18 +18,6 @@
   <a href="https://github.com/DeathNoteDev" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <a href="https://leetcode.com/u/_DeathNote/" target="_blank">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=111827" alt="LeetCode" />
-  </a>
-  <a href="https://codeforces.com/profile/DeathNote" target="_blank">
-    <img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" />
-  </a>
-  <a href="https://atcoder.jp/users/Death_Note" target="_blank">
-    <img src="https://img.shields.io/badge/AtCoder-0891B2?style=for-the-badge&logo=codeigniter&logoColor=white" alt="AtCoder" />
-  </a>
-  <a href="https://www.codechef.com/users/priyanshu9696" target="_blank">
-    <img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" />
-  </a>
   <a href="mailto:priyanshuguptanitian9696@gmail.com">
     <img src="https://img.shields.io/badge/Email-2563EB?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
@@ -52,7 +40,7 @@ In competitive programming, I have solved **1,700+ problems** across platforms w
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://leetcode.com/u/_DeathNote/">LeetCode</a> — <code>_DeathNote</code></h3>
+      <h3>LeetCode</h3>
       <img src="https://img.shields.io/badge/Rank-Knight-2563EB?style=flat-square" alt="LeetCode Knight" />
       <img src="https://img.shields.io/badge/Rating-1982%20(Top%203.50%25)-0284C7?style=flat-square" alt="LeetCode Rating 1982" />
       <img src="https://img.shields.io/badge/Solved-880%2B-0891B2?style=flat-square" alt="880+ Problems Solved" />
@@ -60,7 +48,7 @@ In competitive programming, I have solved **1,700+ problems** across platforms w
       Consistent algorithmic practice across dynamic programming, graphs, trees, and contest speed.
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://codeforces.com/profile/DeathNote">Codeforces</a> — <code>DeathNote</code></h3>
+      <h3>Codeforces</h3>
       <img src="https://img.shields.io/badge/Rank-Expert-2563EB?style=flat-square" alt="Codeforces Expert" />
       <img src="https://img.shields.io/badge/Rating-1609-0284C7?style=flat-square" alt="Codeforces Rating 1609" />
       <img src="https://img.shields.io/badge/Solved-560%2B-0891B2?style=flat-square" alt="560+ Problems Solved" />
@@ -70,14 +58,14 @@ In competitive programming, I have solved **1,700+ problems** across platforms w
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://atcoder.jp/users/Death_Note">AtCoder</a> — <code>Death_Note</code></h3>
+      <h3>AtCoder</h3>
       <img src="https://img.shields.io/badge/Rank-Cyan%20Coder-06B6D4?style=flat-square" alt="AtCoder Cyan Coder" />
       <img src="https://img.shields.io/badge/Rating-1326-0284C7?style=flat-square" alt="AtCoder Rating 1326" />
       <br /><br />
       Competing in AtCoder Beginner &amp; Regular Contests for mathematical and implementation precision.
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://www.codechef.com/users/priyanshu9696">CodeChef</a> — <code>priyanshu9696</code></h3>
+      <h3>CodeChef</h3>
       <img src="https://img.shields.io/badge/Rank-3%20Star-2563EB?style=flat-square" alt="CodeChef 3-Star" />
       <img src="https://img.shields.io/badge/Rating-1724-0284C7?style=flat-square" alt="CodeChef Rating 1724" />
       <br /><br />
